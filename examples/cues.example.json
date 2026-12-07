@@ -1,0 +1,20 @@
+{
+  "video": "your-video.mp4",
+  "out_dir": "out-v1",
+  "voice": {"keep": true, "speech": "auto"},
+  "music": {"file": "your-lyria-track.m4a", "segments": [
+      {"src_start": 0.0, "src_end": 15.8, "at_sec": 0.0},
+      {"src_start": 30.0, "at_sec": 15.833}
+    ], "fade_in": 0.4, "fade_out": 1.5},
+  "synth": {"actions": [
+    {"action": "match_cut", "at_sec": 5.4, "duration_sec": 0.55, "direction": "ltr", "label": "切镜 1"},
+    {"action": "soft_click", "at_sec": 8.567, "label": "画面落位"},
+    {"action": "select", "peak_at_sec": 23.567, "label": "关键定格"}
+  ]},
+  "library": [
+    {"file": "sonniss:344 Audio - Bass Drops & Downers Vol. 1/DSGNBass_Bass Drop & Downer Fast 16_344 Audio_Bass Drops & Downers.wav",
+     "src_start": 0.0, "src_end": 2.1, "at_sec": 1.567, "align": "start", "gain_db": -2, "label": "开场下坠"},
+    {"file": "sonniss:Cinematic Sound Design - Hybrid Game & UI Elements/Cofetti Whoosh Pluck Spill.wav",
+     "src_start": 0.0, "src_end": 1.8, "at_sec": 19.933, "label": "段落转场"}
+  ]
+}
