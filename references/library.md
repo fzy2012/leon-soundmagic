@@ -5,6 +5,15 @@
 - **有 Sonniss GDC（推荐）**：质感更真，覆盖纸张、相机、低音下坠、冲击、界面、科幻、环境、人群等合成器做不出来的声音。
 - **没有**：合成器覆盖界面和动效类动作；真实世界的声音用其他有许可的本地录音（自己录的、Freesound CC0 单条下载等），`file` 写本地路径即可，流程不变。
 
+## earshot 自带音效（可选，不占磁盘）
+
+装了 earshot MCP 时可用，不用下载：
+
+- `sfx_list` 列出可用的声音类型和参数。
+- `sfx_render` 出一条：给时长、峰值落点（apex）、音高，返回 wav 路径和实测起点、峰值。
+- `kit_render` 一次出整片：写一个 kit.json 列出每个 cue，返回所有 wav 和 `kit.lock.json`（每条的 onset / peak / end），用实测峰值填 cue 的对齐时间。
+- 生成的 wav 当本地文件写进 `library` cue 的 `file`。和 Sonniss 实录比，它更干净、可调，但质感偏合成；需要真实世界的声音时仍用实录。用前看 earshot 的说明确认许可。
+
 ## 库的位置
 
 按顺序取第一个有值的：`--root` 参数 → 环境变量 `LEON_SFX_LIBRARY` → 技能目录下 `config.json` → 用户配置 `~/.config/leon-soundmagic/config.json`，键名都是 `"sfx_library"`，格式见 `config.example.json`。

@@ -10,7 +10,7 @@
 | 来自 | 拿了什么 | 补了什么 |
 | --- | --- | --- |
 | [Shouzhuo-SFX-skill](https://github.com/Shouzhuo03/Shouzhuo-SFX-skill) | 四个零依赖合成器（Click / Type / Select / Whoosh），从动画代码取时间点和缓动，波峰对齐，`select` 占比预警 | 它只有合成音色、没有配乐和人声处理 → 加了实录音效库、配乐总线、人声闪避和响度控制 |
-| [ReelCue](https://github.com/bmz404/ReelCue) | 整套流程：分析画面 → cue 表 → 分轨 → 人声闪避 → 响度与真峰值 → 成片复核，输出目录不覆盖旧版 | 它用采样拼曲子、依赖较多 → 配乐改为接现成曲子（Lyria 等）并支持按剪点重剪；只依赖 numpy、scipy、ffmpeg |
+| [ReelCue](https://github.com/bmz404/ReelCue) | 整套流程：分析画面 → cue 表 → 分轨 → 人声闪避 → 响度与真峰值 → 成片复核，输出目录不覆盖旧版 | 它用采样拼曲子、依赖较多 → 配乐改为接现成曲子（Lyria 等）并支持按剪点重剪；保留它「先分析参考片的风格再配乐」的做法，分析结果写进 Lyria 提示词；只依赖 numpy、scipy、ffmpeg |
 
 ## 快速开始
 
